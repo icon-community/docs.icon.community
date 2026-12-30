@@ -8,3 +8,4 @@ local
 public/sitemap.xml
 sitemap.xml
 public/api/rss
+out/
