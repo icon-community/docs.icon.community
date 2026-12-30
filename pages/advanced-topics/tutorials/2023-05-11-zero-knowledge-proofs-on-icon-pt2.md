@@ -588,5 +588,5 @@ Overall, In this article we discussed about how to write circuit for a Sudoku ga
 In the third part, we will discuss about how we can use the above circuits in a [Sudoku](https://v23-zkp-examples-sudoku.vercel.app/) game utilizing Zero Knowledge Proof.
 
 ---
-* **Jump back to [Part-1](/tutorials/zkp-on-icon-pt1/)**
-* **Jump ahead to [Part-3](/tutorials/zkp-on-icon-pt3/)**
+* **Jump back to [Part-1](/advanced-topics/tutorials/2023-05-10-zero-knowledge-proofs-on-icon-pt1)**
+* **Jump ahead to [Part-3](/advanced-topics/tutorials/2023-05-12-zero-knowledge-proofs-on-icon-pt3)**

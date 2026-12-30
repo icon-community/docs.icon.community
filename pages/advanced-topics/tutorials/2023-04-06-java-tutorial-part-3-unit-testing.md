@@ -103,7 +103,7 @@ BUILD SUCCESSFUL in 504ms
 ```
 
 ## Further Resources
-* Smart contracts in the official docs: https://docs.icon.community/icon-stack/smart-contracts
+* Smart contracts in the official docs: [https://docs.icon.community/develop-on-icon-chain/smart-contracts](/develop-on-icon-chain/smart-contracts)
 * Java score examples: https://github.com/icon-project/java-score-examples
 * Javaee scorex: https://github.com/icon-project/javaee-scorex
 * javaee module source: https://github.com/icon-project/goloop/tree/master/javaee/api/src/java/score

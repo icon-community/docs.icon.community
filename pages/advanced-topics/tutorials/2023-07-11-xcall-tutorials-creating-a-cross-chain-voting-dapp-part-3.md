@@ -11,6 +11,9 @@ tags:
 - solidity
 - ICON GMP (xCall)
 ---
+
+> **Testnets offline.** This guide uses ICON test networks that have been shut down, so its steps can no longer be completed.
+
 ## Introduction
 
 In the first two parts of this series about creating a cross chain voting dApp we created the Java and Solidity smart contracts, executed the deployment and created the nodejs scripts to interact with the contracts.
@@ -485,7 +488,7 @@ Once the limit is reached a `revert` is raised in the dApp contract on the desti
 In the next tutorial we will explain unit testing for the Java and Solidity smart contracts.
 
 ## Further Resources
-* Smart contracts in the official docs: https://docs.icon.community/icon-stack/smart-contracts
+* Smart contracts in the official docs: [https://docs.icon.community/develop-on-icon-chain/smart-contracts](/develop-on-icon-chain/smart-contracts)
 * Java score examples: https://github.com/icon-project/java-score-examples
 * Javaee scorex: https://github.com/icon-project/javaee-scorex
 * javaee api docs: https://www.javadoc.io/doc/foundation.icon/javaee-api/latest/index.html

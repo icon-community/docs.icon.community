@@ -21,7 +21,7 @@ ICX has a variety of use cases from governance of the ICON blockchain to DeFi co
 
 ### Governance
 
-As an ICX holder you can stake and delegate your ICX to a validator as part of ICON’s on-chain governance model. ICX staking means locking up the ICX in your wallet in exchange for daily ICX rewards. You must delegate the staked ICX to a [validator](/glossary/validator-node/) in order to receive these rewards.
+As an ICX holder you can stake and delegate your ICX to a validator as part of ICON’s on-chain governance model. ICX staking means locking up the ICX in your wallet in exchange for daily ICX rewards. You must delegate the staked ICX to a [validator](/operate-icon/network/validator-nodes) in order to receive these rewards.
 
 As a reward for participating in ICON’s governance, stakers receive an annual reward rate of around 6-8% per year. This number fluctuates based on the overall amount of ICX currently staked. If 100% of the network is staked, the reward rate would be 3.06%, while if only 1% of the network was staked, the reward rate would be 306.46%.
 
@@ -35,7 +35,7 @@ Meanwhile, broof is a documentation service that embeds certificate into ICX tra
 
 ### P2P Currency
 
-ICX can also function as a peer-to-peer currency in order to transact value in a permissionless, borderless, and non-custodial manner. With the presence of highly liquid markets for ICX, utilizing ICX for peer-to-peer transactions can be done relatively quickly and seamlessly. Additionally, ICX serves as a currency within dApps on the ICON network, including [Craft](https://craft.network), ICON’s premier NFT marketplace.
+ICX can also function as a peer-to-peer currency in order to transact value in a permissionless, borderless, and non-custodial manner. With the presence of highly liquid markets for ICX, utilizing ICX for peer-to-peer transactions can be done relatively quickly and seamlessly. Additionally, ICX serves as a currency within dApps on the ICON network, including Craft, ICON’s premier NFT marketplace.
 
 ## How to Earn Yield on ICX
 
@@ -45,7 +45,7 @@ There are two primary ways to earn yield through the ICON network – native sta
 
 For users who may be more risk averse, the safest way to ensure your ICX token is earning yield is through natively staking your ICX token as part of ICON’s governance protocol. 
 
-Using one of the available ICON wallets (which are explored further below), users can delegate their ICX to a [validator node](/glossary/validator-node/) of their choice. Validators are responsible for making governance decisions within the ICON governance protocol while also operating nodes to ensure the ICON blockchain remains active at all times. 
+Using one of the available ICON wallets (which are explored further below), users can delegate their ICX to a [validator node](/operate-icon/network/validator-nodes) of their choice. Validators are responsible for making governance decisions within the ICON governance protocol while also operating nodes to ensure the ICON blockchain remains active at all times. 
 
 As a reward for participating in this process, those who delegate their ICX receive an annual reward rate of around 6-7% per year, paid in ICX. Rewards are distributed every 24 hours and can be claimed immediately upon distribution via one of the available ICON wallets. The reward rate fluctuates based on the total amount of ICX that has been delegated. 
 
@@ -63,13 +63,13 @@ Alternately, users can also deposit their ICX into a liquidity pool of sICX/ICX.
 
 #### Omm
 
-Balanced isn’t the only option ICX holders have when it comes to decentralized finance. Another protocol available is the “Open Money Market”, also referred to as [OMM](https://omm.finance). OMM is exactly what it says it is – an open money market!
+Balanced isn’t the only option ICX holders have when it comes to decentralized finance. Another protocol available is the “Open Money Market”, also referred to as OMM. OMM is exactly what it says it is – an open money market!
 
 Users can elect to either lend or borrow ICX (or other ICON-based tokens) and will either receive or pay interest based on the given supply and demand dynamics of a given market. In addition, users who do either activity will also be able to earn $OMM, the governance token of OMM.
 
 #### Optimus
 
-[Optimus](https://www.optimusfinance.network/), one of the newest DeFi protocols, is also available. Optimus is what is referred to as a “yield optimizer”, meaning users can deposit their ICX, pick a strategy, and “set it and forget it” as the protocol will interact with other ICON DeFi applications in order to execute a yield strategy based on the users preferences and risk tolerance.
+Optimus, one of the newest DeFi protocols, is also available. Optimus is what is referred to as a “yield optimizer”, meaning users can deposit their ICX, pick a strategy, and “set it and forget it” as the protocol will interact with other ICON DeFi applications in order to execute a yield strategy based on the users preferences and risk tolerance.
 
 ## How to Buy ICX
 
@@ -94,7 +94,7 @@ The [Hana](https://chrome.google.com/webstore/detail/hana/jfdlamikmbghhapbgfoogd
 
 ### ICONex
 
-[ICONex](https://chrome.google.com/webstore/detail/iconex/flpiciilemghbmfalicajoolhkkenfel?hl=en) is the original wallet developed by the ICON Foundation and is also available as a Chrome extension. Similar to Hana, ICONex also provides multi-chain support, but only between ICON and Ethereum. ICONex also offers some additional and more complex features including P-Rep bonding and custom smart contracts calls for more advanced users. ICONex is also compatible with the Ledger hardware wallet.
+ICONex is the original wallet developed by the ICON Foundation and is also available as a Chrome extension. Similar to Hana, ICONex also provides multi-chain support, but only between ICON and Ethereum. ICONex also offers some additional and more complex features including P-Rep bonding and custom smart contracts calls for more advanced users. ICONex is also compatible with the Ledger hardware wallet.
 
 ### MyIconWallet
 

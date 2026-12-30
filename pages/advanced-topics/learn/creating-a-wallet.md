@@ -46,4 +46,4 @@ Memorizing your crypto wallet address is not easy, so it is smart to use copying
 When you complete the withdrawal from the exchange account, it will take some time for the crypto to reach your anonymous crypto wallet. On the Bitcoin blockchain, this may take up to forty minutes. On the Ethereum blockchain and the ICON blockchain, fast crypto transactions are more common.
 
 ## Best crypto wallet for NFTs
-Not all crypto wallets offer NFT storage in a visible and intuïtive way. [Hana Wallet]((https://hanawallet.io/)) offers a simple and secure way to manage all your tokens and NFTs across multiple blockchains.
+Not all crypto wallets offer NFT storage in a visible and intuïtive way. [Hana Wallet](https://hanawallet.io/) offers a simple and secure way to manage all your tokens and NFTs across multiple blockchains.

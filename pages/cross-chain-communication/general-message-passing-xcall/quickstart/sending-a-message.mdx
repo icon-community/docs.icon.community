@@ -2,7 +2,13 @@
 description: This is how you send a cross chain message using xCall.
 ---
 
+import { Callout } from "nextra/components";
+
 # Sending a message with xCall
+
+<Callout type="info">
+  **Testnets offline.** This guide uses ICON test networks that have been shut down, so its steps can no longer be completed.
+</Callout>
 
 In the following document we are going to go in detail about the process of sending a cross chain encoded message using xCall.
 
@@ -16,8 +22,8 @@ We are going to interact with 2 JVM chains, the origin chain being the Lisbon te
 
 As a prerequisite to follow this tutorial you have to setup the following.
  * Clone the repo for the demo (https://github.com/icon-project/xcall-multi-jvm-jvm-demo).
- * Have ICX testnet balance for the Lisbon chain, you can use the following [faucet](https://faucet.iconosphere.io/).
- * Have HVH testnet balance for the Altair chain (use the following [faucet](https://faucet.altair.havah.io/)).
+ * Have ICX testnet balance for the Lisbon chain, you can use the following faucet.
+ * Have HVH testnet balance for the Altair chain (use the following faucet).
 
 > Before diving into the process of using xCall to send messages across blockchains is important to notice that due to the nature of this process a moderate level of knowledge about programming with JavaScript and interacting with blockchains is necessary to be able to follow the explanation.
 >
