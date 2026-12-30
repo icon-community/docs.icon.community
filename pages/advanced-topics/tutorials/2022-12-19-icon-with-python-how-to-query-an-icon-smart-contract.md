@@ -8,7 +8,7 @@ tags:
 - python
 ---
 
-In the [previous tutorial](/tutorials/icon-with-python-getting-started-with-the-icon-python-sdk/), you learned how to set up a proper Python development environment for building apps and bots that interact with the ICON blockchain. Now that we've walked through the basics, let's dive into how to use the ICON Python SDK to query any smart contract on the ICON blockchain.
+In the [previous tutorial](/advanced-topics/tutorials/2022-11-11-icon-with-python-getting-started-with-the-icon-python-sdk), you learned how to set up a proper Python development environment for building apps and bots that interact with the ICON blockchain. Now that we've walked through the basics, let's dive into how to use the ICON Python SDK to query any smart contract on the ICON blockchain.
 
 **NOTE: Example code for this tutorial can be found [here](https://github.com/rhizome-labs/icon-python-tutorials/tree/main/icon_python_tutorials/projects/2_how-to-send-an-icx-transaction).**
 

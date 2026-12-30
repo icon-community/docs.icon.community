@@ -78,7 +78,7 @@ Validators are chosen by stakers, and rewarded by the blockchain for producing b
 
 ## The Contribution Proposal System
 
-The [Contribution Proposal System (CPS)](/learn/cps/) is a decentralized grant program operated by a subset of ICON validators. The CPS switches between two “periods” on a biweekly basis. During the application period, applicants can submit new proposals and progress reports. Following the application period, the voting period is when validators review and vote on proposals and progress reports.
+The [Contribution Proposal System (CPS)](/advanced-topics/learn/what-is-cps) is a decentralized grant program operated by a subset of ICON validators. The CPS switches between two “periods” on a biweekly basis. During the application period, applicants can submit new proposals and progress reports. Following the application period, the voting period is when validators review and vote on proposals and progress reports.
 
 To apply to the CPS, an applicant must prepare a proposal and submit it with an on-chain transaction during the application period (there is no need to go through additional KYC procedures). After a proposal is submitted, it needs to be sponsored by an ICON validator who must commit an ICX bond equivalent to 10% of the requested funding amount. Once a proposal has been sponsored, it is moved to the voting queue for validators.
 
@@ -92,7 +92,7 @@ The ICON ecosystem has two related interoperability solutions – BTP and ICON B
 
 ### Blockchain Transmission Protocol (BTP)
 
-As part of its 2.0 upgrade, ICON added support for [Blockchain Transmission Protocol (BTP)](/learn/btp/) – a decentralized and trustless interoperability solution that utilizes light clients – contracts that maintain block state – for verification of cross-chain messages. To pass messages between blockchains, BTP relies on incentivized and community-operated relays to ensure decentralization.
+As part of its 2.0 upgrade, ICON added support for [Blockchain Transmission Protocol (BTP)](/cross-chain-communication/blockchain-transmission-protocol-btp) – a decentralized and trustless interoperability solution that utilizes light clients – contracts that maintain block state – for verification of cross-chain messages. To pass messages between blockchains, BTP relies on incentivized and community-operated relays to ensure decentralization.
 
 Unlike interoperability solutions that rely on relays to verify and pass messages, BTP relays only pass messages. Thus, relays do not factor into BTP’s security model, and only contribute to network liveness and reliability. With this design, BTP is able to maintain a fully trustless environment that doesn’t rely on third party oracles or custodians.
 
@@ -100,13 +100,13 @@ BTP also supports generic smart contract calls, which means it can be used for a
 
 ### ICON Bridge
 
-[ICON Bridge](/learn/icon-bridge/) shares a similar architecture to BTP, with the major difference being its message verification and relay layer. Since BTP uses on-chain light clients for message verification, integrating new blockchains into the BTP ecosystem may require a hard fork to add support for specific hashing algorithms. Thus, deployment of BTP is reliant upon hard fork schedules of individual blockchains.
+[ICON Bridge](/advanced-topics/learn/what-is-icon-bridge) shares a similar architecture to BTP, with the major difference being its message verification and relay layer. Since BTP uses on-chain light clients for message verification, integrating new blockchains into the BTP ecosystem may require a hard fork to add support for specific hashing algorithms. Thus, deployment of BTP is reliant upon hard fork schedules of individual blockchains.
 
 To address this inefficiency, ICON Bridge replaces BTP’s on-chain light client message verification with a trusted bridge operator – a design that is similar to existing traditional bridging solutions. ICON Bridge, while not as decentralized as BTP, allows for blockchain integrations at a more rapid pace because it doesn’t require blockchains to hard fork. ICON Bridge allows users to take advantage of cross-chain experiences while BTP support is formalized.
 
 ### Interoperability Incentive Program
 
-ICON’s [Interoperability Incentive Program](/interoperability-incentive-program/) is a 200 million ICX fund dedicated to development of cross-chain applications and infrastructure that utilize ICON’s BTP and ICON Bridge technologies. The Interoperability Incentive Program seeks to distribute 80 million ICX to BTP-enabled products and 120 million ICX for cross-chain use cases over a period of five years.
+ICON’s Interoperability Incentive Program is a 200 million ICX fund dedicated to development of cross-chain applications and infrastructure that utilize ICON’s BTP and ICON Bridge technologies. The Interoperability Incentive Program seeks to distribute 80 million ICX to BTP-enabled products and 120 million ICX for cross-chain use cases over a period of five years.
 
 ## ICON For Developers
 
