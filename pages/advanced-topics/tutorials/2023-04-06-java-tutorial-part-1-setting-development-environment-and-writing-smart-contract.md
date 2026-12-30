@@ -11,7 +11,7 @@ tags:
 - gradle
 ---
 
-> **Testnets offline.** This guide uses ICON test networks that have been shut down, so its steps can no longer be completed.
+> **Testnets offline.** The ICON test networks mentioned in this guide have been shut down. Only the steps for a local network can still be followed.
 
 ## Introduction
 
