@@ -5,67 +5,50 @@ import Image from "next/image";
 import Link from "next/link";
 import { NextSeoProps } from "next-seo";
 
+const ARCHIVE_DESCRIPTION =
+  "The ICON Network has closed. This documentation is kept as a historical record and is no longer maintained.";
+const ARCHIVE_IMAGE = "https://docs.icon.community/images/link-preview-archive.png";
+
+function useDescription() {
+  const { pathname } = useRouter();
+  const { frontMatter } = useConfig();
+  return (pathname !== "/" && frontMatter.description) || ARCHIVE_DESCRIPTION;
+}
+
 const config: DocsThemeConfig = {
   project: {
     link: "https://github.com/icon-community/docs.icon.community"
   },
   docsRepositoryBase: "https://github.com/icon-community/docs.icon.community/blob/master",
   useNextSeoProps(): NextSeoProps {
-    const { asPath } = useRouter();
-    const { title, frontMatter } = useConfig();
-    const commonMetadata = {
-      titleTemplate: "%s – ICON Documentation",
-      description: frontMatter.description || "ICON's Cross-Chain Framework simplifies cross-chain development with its easy-to-use cross-chain messaging standard and connections to secure bridging protocols.",
+    const { asPath, pathname } = useRouter();
+    const isHome = pathname === "/";
+    const description = useDescription();
+
+    return {
+      // Inner pages keep their own title, also in og:title.
+      ...(isHome && { title: "ICON Documentation Archive" }),
+      titleTemplate: isHome ? "%s" : "%s – ICON Documentation",
+      description,
       openGraph: {
-        title: "ICON Documentation",
-        description: "ICON's Cross-Chain Framework simplifies cross-chain development with its easy-to-use cross-chain messaging standard and connections to secure bridging protocols.",
+        description,
         url: `https://docs.icon.community${asPath}`,
         siteName: "ICON Documentation",
         images: [
           {
-            url: "https://docs.icon.community/images/link-preview.jpg",
-            alt: "ICON Documentation",
+            url: ARCHIVE_IMAGE,
+            alt: "ICON developer documentation archive",
             width: 1200,
             height: 630
-          },
-          {
-            url: "https://docs.icon.community/images/link-preview.jpg",
-            alt: "ICON Documentation",
-            width: 1800,
-            height: 1600
           }
         ],
         locale: "en_US",
         type: "website"
       },
       twitter: {
-        cardType: 'summary_large_image',
-        site: '@poweredbyicx',
-        description: "ICON's Cross-Chain Framework simplifies cross-chain development with its easy-to-use cross-chain messaging standard and connections to secure bridging protocols.",
-        title: "ICON Documentation",
-        images: {
-          url: "https://docs.icon.community/images/link-preview.jpg",
-          alt: "ICON Documentation",
-          width: 1200,
-          height: 630
-        }
+        cardType: "summary_large_image"
       }
     };
-
-    if (asPath !== "/") {
-      return {
-        ...commonMetadata,
-        titleTemplate: "%s – ICON Documentation",
-        description: frontMatter.description
-      };
-    } else {
-      return {
-        ...commonMetadata,
-        title: "ICON Documentation",
-        description:
-          "ICON's Cross-Chain Framework simplifies cross-chain development with its easy-to-use cross-chain messaging standard and connections to secure bridging protocols."
-      };
-    }
   },
   gitTimestamp: () => {
     const { frontMatter } = useConfig();
@@ -83,6 +66,7 @@ const config: DocsThemeConfig = {
   head: () => {
     const { asPath, defaultLocale, locale } = useRouter();
     const { title, frontMatter } = useConfig();
+    const description = useDescription();
     const gitTimestampString = frontMatter.gitTimestamp;
     const realTitle = title !== "Index" ? title : "ICON Documentation";
 
@@ -127,8 +111,8 @@ const config: DocsThemeConfig = {
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta httpEquiv="Content-Language" content="en" />
         <meta name="apple-mobile-web-app-title" content="ICON Documentation" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:image" content="/images/link-preview.jpg" />
+        <meta name="twitter:image" content={ARCHIVE_IMAGE} />
+        <meta name="twitter:description" content={description} />
         <meta name="twitter:site:domain" content="docs.icon.community" />
         <meta name="twitter:url" content="https://docs.icon.community" />
         <script
