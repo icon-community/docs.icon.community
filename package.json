@@ -1,8 +1,9 @@
 {
   "name": "nextra-docs-template",
   "version": "0.0.1",
+  "packageManager": "pnpm@10.34.10",
   "engines": {
-    "node": "22.x"
+    "node": "24.x"
   },
   "description": "Nextra docs template",
   "scripts": {
