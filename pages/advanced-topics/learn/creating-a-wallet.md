@@ -5,6 +5,9 @@ slug: creating-a-crypto-wallet
 description: Creating an anonymous crypto wallet is easy, because self-custody blockchain wallets do not require KYC verification.
 author: eye-on-icon
 ---
+
+> **Archived page.** ICON is closed. This page is a historical record. Do not follow its steps or send funds based on it.
+
 ## Introduction
 A crypto wallet or digital wallet, is an application that helps you store your crypto. It functions like a bank account and makes it possible for you to send and receive that crypto from anywhere in the world.
 

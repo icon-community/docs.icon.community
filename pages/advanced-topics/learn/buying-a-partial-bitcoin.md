@@ -5,6 +5,9 @@ slug: buying-a-partial-bitcoin
 description: Bitcoin (BTC) has been around for a while, but it is still one of the most popular and talked about cryptocurrencies.
 author: eye-on-icon
 ---
+
+> **Archived page.** ICON is closed. This page is a historical record. Do not follow its steps or send funds based on it.
+
 ## Introduction
 Bitcoin (BTC) has been around for a while, but it is still one of the most popular and talked about cryptocurrencies. Many have asked: **Should I buy bitcoin?** Or even wondered Is it too **late to buy bitcoin**?
 
