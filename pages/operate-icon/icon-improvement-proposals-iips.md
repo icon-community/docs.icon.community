@@ -2,7 +2,7 @@
 
 ## What is an ICON Improvement Proposal?
 
-An [_ICON Improvement Proposal (IIP)_](https://icon.community/glossary/icon-improvement-proposals/) is defined as follows by the ICON glossary:
+An _ICON Improvement Proposal (IIP)_ is defined as follows by the ICON glossary:
 
 > Standards for the ICON platform, including core protocol specifications, client APIs, and contract standards. Including ideas for new standards
 

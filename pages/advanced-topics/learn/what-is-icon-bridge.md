@@ -6,8 +6,8 @@ author: rhizome-labs
 description: ICON Bridge is an early iteration of ICON’s cutting-edge interoperability product, BTP, which allows cross-chain transfers and integration with any blockchain that supports smart contracts.
 ---
 ## Introduction
-* *07/09/22: Audit information updated to reflect [July Development Update](https://icon.community/blog/2022/icon-development-update-july-2022/)*
-* *01/16/23: Download the [FYEO Security Assessment of ICON Bridge Blockchain Transmission Protocol (BTP)](https://icon.community/assets/FYEO-security-assessment-of-ICON-Bridge-Blockchain-Transmission-Protocol-BTP.pdf)*
+* *07/09/22: Audit information updated to reflect July Development Update*
+* *01/16/23: Download the [FYEO Security Assessment of ICON Bridge Blockchain Transmission Protocol (BTP)](/assets/FYEO-security-assessment-of-ICON-Bridge-Blockchain-Transmission-Protocol-BTP.pdf)*
 
 ICON Bridge is an early iteration of ICON’s cutting-edge interoperability product, BTP, which allows cross-chain transfers and integration with any blockchain that supports smart contracts.
 

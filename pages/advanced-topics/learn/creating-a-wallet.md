@@ -23,7 +23,7 @@ Deciding which one is better, **crypto exchange vs wallet**, all depends on the 
 
 ## Anonymous crypto wallet
 
-Creating an **anonymous crypto wallet** is easy, because self-custody blockchain wallets do not require KYC verification. With this [easy tutorial](https://icon.community/blog/2022/icon-wallet/), you will learn how to set up an anonymous crypto wallet, send transactions, use staking and more.
+Creating an **anonymous crypto wallet** is easy, because self-custody blockchain wallets do not require KYC verification. With this easy tutorial, you will learn how to set up an anonymous crypto wallet, send transactions, use staking and more.
 
 After installing a new (multi-blockchain) crypto wallet, users can make a **crypto wallet address** on whichever available blockchain they like. Not all crypto wallets allow access to multiple blockchains. However, [Hana Wallet](https://hanawallet.io/) supports up to 6 blockchains per user.
 
