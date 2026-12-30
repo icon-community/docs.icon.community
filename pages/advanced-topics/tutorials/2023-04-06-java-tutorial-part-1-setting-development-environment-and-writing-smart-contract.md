@@ -10,6 +10,9 @@ tags:
 - smart contract
 - gradle
 ---
+
+> **Testnets offline.** This guide uses ICON test networks that have been shut down, so its steps can no longer be completed.
+
 ## Introduction
 
 A smart contract is a self-contained program that is stored and replicated on a blockchain network. When a contract is deployed to the blockchain, it becomes a part of the blockchain and is stored on every node in the network.

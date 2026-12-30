@@ -11,6 +11,9 @@ tags:
 - solidity
 - ICON GMP (xCall)
 ---
+
+> **Testnets offline.** This guide uses ICON test networks that have been shut down, so its steps can no longer be completed.
+
 ## Introduction
 
 In the first part of this series about creating a cross chain voting dApp that interacts with ICON GMP (xCall) we went over the process of setting up the project and detailing the code logic in our Java and Solidity smart contracts.
