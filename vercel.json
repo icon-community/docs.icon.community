@@ -1,4 +1,12 @@
 {
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/cross-chain-communication/integrations",
+      "destination": "/cross-chain-communication/active-development",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/api/rss",
