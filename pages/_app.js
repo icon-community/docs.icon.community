@@ -4,14 +4,14 @@ import { Analytics } from '@vercel/analytics/react';
 import Layout from '../components/layout';
 import { MendableChatBubble } from "@mendable/search";
 import { Topbar } from '../components/topbar';
-import { SodaxAnnouncement } from '../components/sodax-announcement';
+import { ArchiveBanner } from '../components/archive-banner';
 import { APIDataContextProvider } from '../contexts/APIDataContext';
 
 function MyApp({ Component, pageProps }) {
   return (
     <APIDataContextProvider>
       <main lang="en" className="font-montserrat">
-        <SodaxAnnouncement />
+        <ArchiveBanner />
         <Layout>
           <Topbar />
           <Component {...pageProps} />
