@@ -156,6 +156,6 @@ curl -X POST --data '{"jsonrpc": "2.0", "id": 1, "method": "icx_call", "params":
 ```
 
 ## Further Resources
-* https://docs.icon.community/getting-started/how-to-run-a-local-network
+* [https://docs.icon.community/operate-icon/how-to-run-a-local-network](/operate-icon/how-to-run-a-local-network)
 * https://github.com/icon-project/gochain-local
 * https://github.com/icon-community/gochain-local-decentralize

@@ -63,7 +63,7 @@ The best way to learn how to query smart contracts is to, well, query some smart
 
 ICON has a price feed oracle operated by Band, an oracle-focused protocol that brings off-chain data on-chain. The Band price feed oracle includes quotes for a variety of digital assets such as BTC, ETH, and ICX. Let's take a look at how to query the ICON blockchain for the current price of ICX expressed in USD.
 
-First, we need to a contract address. Luckily, the Band oracle contract address is [listed in the official ICON documentation](https://docs.icon.community/v/icon1/oracles/band-protocol).
+First, we need to a contract address. Luckily, the Band oracle contract address is listed in the official ICON documentation.
 
 ```
 Band Oracle: cx087b4164a87fdfb7b714f3bafe9dfb050fd6b132

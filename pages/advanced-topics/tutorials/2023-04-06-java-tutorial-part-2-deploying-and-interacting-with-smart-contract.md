@@ -293,12 +293,12 @@ The result of calling `icx_getScoreApi` to the contract we have just created wou
 ```
 
 For calling the methods in a smart contract we have 2 main RPC JSON methods to use:
-* `icx_call`: for readonly methods ([link](https://docs.icon.community/icon-stack/client-apis/json-rpc-api/v3#icx_call)).
-* `icx_sendTransaction`: for write methods. These calls require the RPC json to be signed using the private key. ([link](https://docs.icon.community/icon-stack/client-apis/json-rpc-api/v3#icx_sendtransaction))
+* `icx_call`: for readonly methods ([link](/develop-on-icon-chain/client-apis/json-rpc-api)).
+* `icx_sendTransaction`: for write methods. These calls require the RPC json to be signed using the private key. ([link](/develop-on-icon-chain/client-apis/json-rpc-api))
 
 
 ## Further Resources
-* Smart contracts in the official docs: https://docs.icon.community/icon-stack/smart-contracts
+* Smart contracts in the official docs: [https://docs.icon.community/develop-on-icon-chain/smart-contracts](/develop-on-icon-chain/smart-contracts)
 * Java score examples: https://github.com/icon-project/java-score-examples
 * Javaee scorex: https://github.com/icon-project/javaee-scorex
 * javaee module source: https://github.com/icon-project/goloop/tree/master/javaee/api/src/java/score

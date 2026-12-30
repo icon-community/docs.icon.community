@@ -25,7 +25,7 @@ In the following guide we are going to explain in detail the process of:
 ### Prerequisites
 
 For setting the development environment we need to install the following programs:
-* Install OpenJDK, go, and goloop. [Follow these instructions to install goloop](https://docs.icon.community/concepts/computational-utilities/goloop/setup) (this has instructions for OpenJDK, go and goloop).
+* Install OpenJDK, go, and goloop. [Follow these instructions to install goloop](/develop-on-icon-chain/blockchain-components/goloop/setup) (this has instructions for OpenJDK, go and goloop).
 * [Install gradle](https://docs.gradle.org/current/userguide/installation.html)
 
 For the smart contract deployment you can either choose to deploy on a testnet in the ICON Blockchain or run a local network.
@@ -34,7 +34,7 @@ If you want to deploy to a testnet you will need to have ICX in your selected te
 * https://faucet.iconosphere.io/
 
 For setting up a local network, you can follow this guide
-* https://docs.icon.community/getting-started/how-to-run-a-local-network
+* [https://docs.icon.community/operate-icon/how-to-run-a-local-network](/operate-icon/how-to-run-a-local-network)
 
 ### Creating the project workspace with gradle
 
@@ -345,7 +345,7 @@ $ tree -I 'classes|generated|report|gradle|src|tmp|reports|test-results|Makefile
 The file that we are going to deploy into the ICON Blockchain is `poll-contract-optimized.jar`.
 
 ## Further Resources
-* Smart contracts in the official docs: https://docs.icon.community/icon-stack/smart-contracts
+* Smart contracts in the official docs: [https://docs.icon.community/develop-on-icon-chain/smart-contracts](/develop-on-icon-chain/smart-contracts)
 * Java score examples: https://github.com/icon-project/java-score-examples
 * Javaee scorex: https://github.com/icon-project/javaee-scorex
 * javaee module source: https://github.com/icon-project/goloop/tree/master/javaee/api/src/java/score
