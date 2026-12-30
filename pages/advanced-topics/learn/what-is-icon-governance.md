@@ -6,7 +6,11 @@ author: rhizome-labs
 description: ICON is a DPoS network where stakers delegate ICX to validators that produce blocks and participate in governance.
 ---
 
+<div class="after-close">
+
 > **Archived page.** ICON is closed. This page is a historical record. Do not follow its steps or send funds based on it.
+
+</div>
 
 ## Introduction
 ICON is a delegated proof-of-stake (DPoS) network, which means a majority of stakeholders delegate their share of the network – in this case, ICX – to registered validators that produce blocks and participate in governance. ICON’s DPoS consensus lets non-technical stakeholders benefit from staking without having to set up a node or join a staking pool.

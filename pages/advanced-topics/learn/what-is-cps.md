@@ -6,7 +6,11 @@ slug: cps
 author: rhizome-labs
 ---
 
+<div class="after-close">
+
 > **Archived page.** ICON is closed. This page is a historical record. Do not follow its steps or send funds based on it.
+
+</div>
 
 ## Introduction
 ICON’s Contribution Proposal System (CPS) is a decentralized grant program operated by validators on the ICON network. The CPS is designed to fund development, marketing, and community-building initiatives that benefit the ICON network in a transparent manner. Compared to other grant programs, ICON’s CPS offers a few key advantages such as distribution of funds via a stablecoin and KYC-less application process. In this article, you’ll learn how to take advantage of ICON’s CPS to bootstrap your next project idea.
