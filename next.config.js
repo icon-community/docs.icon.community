@@ -6,11 +6,5 @@ const withNextra = require("nextra")({
 
 module.exports = withNextra({
   output: "export",
-  images: { unoptimized: true },
-  webpack: (config, { isServer, dev }) => {
-    if (isServer && !dev) {
-      require("./scripts/generate-sitemap");
-    }
-    return config;
-  }
+  images: { unoptimized: true }
 });
