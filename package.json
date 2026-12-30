@@ -7,7 +7,7 @@
   "description": "Nextra docs template",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/generate-rss.mjs && next build",
     "start": "next start"
   },
   "repository": {
