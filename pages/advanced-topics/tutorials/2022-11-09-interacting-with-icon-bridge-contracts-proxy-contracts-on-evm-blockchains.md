@@ -10,7 +10,7 @@ tags:
 - javascript
 ---
 
-The ICON Network is a decentralized blockchain project from South Korea with the goal of becoming a hub for interconnecting many other blockchains with its [BTP technology](https://medium.com/helloiconworld/blockchain-transmission-protocol-btp-explained-c4d9927ad398), it currently hosts many Dapps (Decentralized Apps) ranging from NFT games and platforms (like [gangstabet](https://gangstabet.io/), [Craft Network](https://craft.network/), [Project Nebula](https://projectnebula.app/), etc) to DeFi platforms (like [Balanced Network](https://balanced.network/), [OMM Finance](https://omm.finance/)and [Optimus Finance](https://optimus.finance/)) and even a fully decentralized casino running entirely on smart contracts ([ICONBet](https://iconbet.io/)).
+The ICON Network is a decentralized blockchain project from South Korea with the goal of becoming a hub for interconnecting many other blockchains with its [BTP technology](https://medium.com/helloiconworld/blockchain-transmission-protocol-btp-explained-c4d9927ad398), it currently hosts many Dapps (Decentralized Apps) ranging from NFT games and platforms (like [gangstabet](https://gangstabet.io/), Craft Network, Project Nebula, etc) to DeFi platforms (like [Balanced Network](https://balanced.network/), OMM Financeand [Optimus Finance](https://optimus.finance/)) and even a fully decentralized casino running entirely on smart contracts (ICONBet).
 
 In this tutorial we will learn to interact with [ICON Bridge](https://medium.com/helloiconworld/introducing-icon-bridge-f8d3f2d93bf8) a chain-agnostic bridge that is able to interconnect any blockchain that supports smart contracts.
 

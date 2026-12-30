@@ -20,7 +20,7 @@ For the smart contract deployment you can either choose to deploy on a testnet i
 
 If you want to deploy to a testnet you will need to have ICX in your selected testnet, for that you can use the following faucet:
 
-[https://faucet.iconosphere.io/](https://faucet.iconosphere.io/)
+`https://faucet.iconosphere.io/`
 
 For setting up a local network, you can follow this guide:
 [How to run a local network](/operate-icon/how-to-run-a-local-network)

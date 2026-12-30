@@ -35,7 +35,7 @@ Meanwhile, broof is a documentation service that embeds certificate into ICX tra
 
 ### P2P Currency
 
-ICX can also function as a peer-to-peer currency in order to transact value in a permissionless, borderless, and non-custodial manner. With the presence of highly liquid markets for ICX, utilizing ICX for peer-to-peer transactions can be done relatively quickly and seamlessly. Additionally, ICX serves as a currency within dApps on the ICON network, including [Craft](https://craft.network), ICON’s premier NFT marketplace.
+ICX can also function as a peer-to-peer currency in order to transact value in a permissionless, borderless, and non-custodial manner. With the presence of highly liquid markets for ICX, utilizing ICX for peer-to-peer transactions can be done relatively quickly and seamlessly. Additionally, ICX serves as a currency within dApps on the ICON network, including Craft, ICON’s premier NFT marketplace.
 
 ## How to Earn Yield on ICX
 
@@ -63,13 +63,13 @@ Alternately, users can also deposit their ICX into a liquidity pool of sICX/ICX.
 
 #### Omm
 
-Balanced isn’t the only option ICX holders have when it comes to decentralized finance. Another protocol available is the “Open Money Market”, also referred to as [OMM](https://omm.finance). OMM is exactly what it says it is – an open money market!
+Balanced isn’t the only option ICX holders have when it comes to decentralized finance. Another protocol available is the “Open Money Market”, also referred to as OMM. OMM is exactly what it says it is – an open money market!
 
 Users can elect to either lend or borrow ICX (or other ICON-based tokens) and will either receive or pay interest based on the given supply and demand dynamics of a given market. In addition, users who do either activity will also be able to earn $OMM, the governance token of OMM.
 
 #### Optimus
 
-[Optimus](https://www.optimusfinance.network/), one of the newest DeFi protocols, is also available. Optimus is what is referred to as a “yield optimizer”, meaning users can deposit their ICX, pick a strategy, and “set it and forget it” as the protocol will interact with other ICON DeFi applications in order to execute a yield strategy based on the users preferences and risk tolerance.
+Optimus, one of the newest DeFi protocols, is also available. Optimus is what is referred to as a “yield optimizer”, meaning users can deposit their ICX, pick a strategy, and “set it and forget it” as the protocol will interact with other ICON DeFi applications in order to execute a yield strategy based on the users preferences and risk tolerance.
 
 ## How to Buy ICX
 
@@ -94,7 +94,7 @@ The [Hana](https://chrome.google.com/webstore/detail/hana/jfdlamikmbghhapbgfoogd
 
 ### ICONex
 
-[ICONex](https://chrome.google.com/webstore/detail/iconex/flpiciilemghbmfalicajoolhkkenfel?hl=en) is the original wallet developed by the ICON Foundation and is also available as a Chrome extension. Similar to Hana, ICONex also provides multi-chain support, but only between ICON and Ethereum. ICONex also offers some additional and more complex features including P-Rep bonding and custom smart contracts calls for more advanced users. ICONex is also compatible with the Ledger hardware wallet.
+ICONex is the original wallet developed by the ICON Foundation and is also available as a Chrome extension. Similar to Hana, ICONex also provides multi-chain support, but only between ICON and Ethereum. ICONex also offers some additional and more complex features including P-Rep bonding and custom smart contracts calls for more advanced users. ICONex is also compatible with the Ledger hardware wallet.
 
 ### MyIconWallet
 

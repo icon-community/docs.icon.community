@@ -121,8 +121,8 @@ Unlike Ethereum and EVM-based blockchains that use the Solidity programming lang
 Similar to Ethereum, ICON has a variety of extensible blockchain token standards that allow developers to quickly bootstrap decentralized applications.
 
 * [IRC-2](https://github.com/icon-project/IIPs/blob/master/IIPS/iip-2.md) – A token standard for issuing fungible tokens (based on ERC-20).
-* [IRC-3](https://github.com/icon2infiniti/Samples/tree/master/IRC3) – A token standard for issuing non-fungible tokens (based on ERC-721).
-* [IRC-16](https://github.com/icon2infiniti/Samples/tree/master/IRC16) – A token standard for tokenizing physical assets such as real estate.
+* IRC-3 – A token standard for issuing non-fungible tokens (based on ERC-721).
+* IRC-16 – A token standard for tokenizing physical assets such as real estate.
 * [IRC-31](https://github.com/icon-project/IIPs/issues/31) – A token standard for issuing multiple token types in a single contract (based on ERC-1155).
 
 ### Identity Management with Magic
@@ -146,7 +146,7 @@ In addition to stablecoin minting, Balanced also features an AMM-style DEX where
 ![omm app](/images/learn/omm-dapp.jpg "omm app")
 
 
-[Omm](https://omm.finance), short for “Open Money Market”, is a variable interest rate DeFi lending and borrowing platform. On Omm, users can deposit a variety of ICON-based assets to borrow against while earning additional rewards in the OMM token. Compared to Balanced which offers zero interest bnUSD minting and a lower LTV, Omm features variable interest rates and a higher LTV.
+Omm, short for “Open Money Market”, is a variable interest rate DeFi lending and borrowing platform. On Omm, users can deposit a variety of ICON-based assets to borrow against while earning additional rewards in the OMM token. Compared to Balanced which offers zero interest bnUSD minting and a lower LTV, Omm features variable interest rates and a higher LTV.
 
 ### Optimus
 
@@ -160,7 +160,7 @@ For example, staking the OMM token on Omm generates claimable staking rewards ev
 
 ![craft app](/images/learn/craft-dapp.jpg "craft app")
 
-[Craft](https://craft.network) is ICON’s premier NFT marketplace. As a community-owned marketplace, Craft distributes a percentage of collected fees to holders of the CFT token.
+Craft is ICON’s premier NFT marketplace. As a community-owned marketplace, Craft distributes a percentage of collected fees to holders of the CFT token.
 
 ## Enterprise Adoption of ICON
 

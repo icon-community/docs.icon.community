@@ -26,7 +26,7 @@ The **best time to buy bitcoin** in the ICON ecosystem is now, as BTCB has becom
 
 *“BTCB is a BEP2/BEP20 asset wrapped (pegged) on BNB Beacon Chain/BNB Smart Chain with a 1:1 peg to BTC locked on the Bitcoin blockchain. BTCB operates on a centralized and trust-based model.”* Read more about this [here](https://www.binance.com/en/blog/chain/experience-btcb--bitcoin-on-bnb-smart-chain-421499824684901264).
 
-[Balanced Network](https://balanced.network/) and the [Nexus Portal](https://nexusportal.io/transfer) allow users to interact with Bitcoin on the ICON blockchain. Users can bridge and/or buy a partial Bitcoin within a few clicks. It is easy to find out **how much bitcoin is $100** on the [Balanced Network](https://balanced.network/) decentralized exchange. At the time of writing, a user will receive 0.006 BTC in exchange for $100. **How much is 10 bitcoin worth?** At the time of writing, this will set you back roughly $170,000.
+[Balanced Network](https://balanced.network/) and the Nexus Portal allow users to interact with Bitcoin on the ICON blockchain. Users can bridge and/or buy a partial Bitcoin within a few clicks. It is easy to find out **how much bitcoin is $100** on the [Balanced Network](https://balanced.network/) decentralized exchange. At the time of writing, a user will receive 0.006 BTC in exchange for $100. **How much is 10 bitcoin worth?** At the time of writing, this will set you back roughly $170,000.
 
 ## Creating a crypto wallet
 A crypto wallet is a digital wallet that stores the public and private keys which are used to identify the owner of the cryptocurrency. If you’re wondering **how to create a crypto wallet**, you can read [this post](/advanced-topics/learn/creating-a-wallet) about creating an anonymous crypto wallet.

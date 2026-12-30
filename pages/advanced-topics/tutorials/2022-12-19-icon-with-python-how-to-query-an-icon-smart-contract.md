@@ -10,7 +10,7 @@ tags:
 
 In the [previous tutorial](/advanced-topics/tutorials/2022-11-11-icon-with-python-getting-started-with-the-icon-python-sdk), you learned how to set up a proper Python development environment for building apps and bots that interact with the ICON blockchain. Now that we've walked through the basics, let's dive into how to use the ICON Python SDK to query any smart contract on the ICON blockchain.
 
-**NOTE: Example code for this tutorial can be found [here](https://github.com/rhizome-labs/icon-python-tutorials/tree/main/icon_python_tutorials/projects/2_how-to-send-an-icx-transaction).**
+**NOTE: Example code for this tutorial can be found here.**
 
 ## What is a Smart Contract Query?
 
@@ -32,7 +32,7 @@ When initializing a `CallBuilder` instance, you can provide the following variab
 
 In practice, creating an instance of `CallBuilder` looks something like this:
 
-**Note: This section uses code snippets. Please refer to the full example code [here](https://github.com/rhizome-labs/icon-python-tutorials/blob/main/icon_python_tutorials/projects/2_how-to-send-an-icx-transaction/main.py) to see a fully-functional script.**
+**Note: This section uses code snippets. Please refer to the full example code here to see a fully-functional script.**
 
 {{< highlight python >}}
 from iconsdk.builder.call_builder import CallBuilder
@@ -69,7 +69,7 @@ First, we need to a contract address. Luckily, the Band oracle contract address 
 Band Oracle: cx087b4164a87fdfb7b714f3bafe9dfb050fd6b132
 ```
 
-Now that we have a contract address, let's use the [RHIZOME Contract Explorer](https://contract-explorer.rhizome.dev/contract/cx087b4164a87fdfb7b714f3bafe9dfb050fd6b132/) to see the various query methods exposed by the smart contract.
+Now that we have a contract address, let's use the RHIZOME Contract Explorer to see the various query methods exposed by the smart contract.
 
 ![Sudoku 3](/images/rhizome-contract-explorer-band-oracle.jpg "Rhizome")
 
@@ -181,7 +181,7 @@ To do this, we'll use the elements below to create a `Call` object.
 * `params`: `{"_id": pool_id}`
 * `height`: `None`
 
-As you may have guessed, `cxa0af3165c08318e988cb30993b3048335b94af6c` is the contract address for the Balanced DEX. The contract's `getPoolStats` method returns a dictionary the contains data about a liquidity pool. The exact liquidity pool to query for is specified with the `_id` parameter set to an integer – this can be verified by [inspecting the contract with the RHIZOME Contract Explorer](https://contract-explorer.rhizome.dev/contract/cxa0af3165c08318e988cb30993b3048335b94af6c/).
+As you may have guessed, `cxa0af3165c08318e988cb30993b3048335b94af6c` is the contract address for the Balanced DEX. The contract's `getPoolStats` method returns a dictionary the contains data about a liquidity pool. The exact liquidity pool to query for is specified with the `_id` parameter set to an integer – this can be verified by inspecting the contract with the RHIZOME Contract Explorer.
 
 Since the total number of pools is unknown, we can't use a `for` loop. Instead, we'll use a `while` loop and increment the `pool_id` variable by 1 at the end of each loop iteration.
 

@@ -31,7 +31,7 @@ For setting the development environment we need to install the following program
 For the smart contract deployment you can either choose to deploy on a testnet in the ICON Blockchain or run a local network.
 
 If you want to deploy to a testnet you will need to have ICX in your selected testnet, for that you can use the following faucet:
-* https://faucet.iconosphere.io/
+* `https://faucet.iconosphere.io/`
 
 For setting up a local network, you can follow this guide
 * [https://docs.icon.community/operate-icon/how-to-run-a-local-network](/operate-icon/how-to-run-a-local-network)
