@@ -57,3 +57,8 @@
         font-family: "Exo", sans-serif;
       }
 }
+
+/* Hidden until the docs close, see components/close-switch.tsx */
+html[data-before-close] .after-close {
+    display: none;
+}

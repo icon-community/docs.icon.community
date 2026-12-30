@@ -7,7 +7,7 @@ author: venture-23
 canonicalURL: "https://medium.com/@iconzkp/zero-knowledge-proof-on-icon-blockchain-part-3-5d45849ccf2e"
 ---
 
-This article is the continuation of the [Part-1](https://icon.community/learn/zkp-on-icon-pt1) & [Part-2](https://icon.community/learn/zkp-on-icon-pt2) of this article series on **Zero Knowledge Proof on ICON Blockchain**. This article features a [ZkSudoku](https://v23-zkp-examples-sudoku.vercel.app/) game that utilizes Zero Knowledge Proof.
+This article is the continuation of the [Part-1](/advanced-topics/tutorials/2023-05-10-zero-knowledge-proofs-on-icon-pt1) & [Part-2](/advanced-topics/tutorials/2023-05-11-zero-knowledge-proofs-on-icon-pt2) of this article series on **Zero Knowledge Proof on ICON Blockchain**. This article features a [ZkSudoku](https://v23-zkp-examples-sudoku.vercel.app/) game that utilizes Zero Knowledge Proof.
 
 In **Part-1**, we started with why we need zero-knowledge proof and in **Part-2**, we dived into the proofs using circom and icon-snarkjs. In this final article, we will create a complete full stack application that solves our problem with Sudoku NFT Collection. We’ll call the project [ZK-Sudoku](https://v23-zkp-examples-sudoku.vercel.app/).
 

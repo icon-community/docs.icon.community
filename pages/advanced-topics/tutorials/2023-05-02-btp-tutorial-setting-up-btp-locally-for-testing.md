@@ -144,7 +144,7 @@ make run-demo
 ## Resources
 * BTP Github repository: [https://github.com/icon-project/btp2](https://github.com/icon-project/btp2)
 * BTP documentation: [https://docs.icon.community/cross-chain-communication/blockchain-transmission-protocol-btp](https://docs.icon.community/cross-chain-communication/blockchain-transmission-protocol-btp)
-* BTP Litepaper: [https://icon.community/assets/btp-litepaper.pdf](https://icon.community/assets/btp-litepaper.pdf)
+* BTP Litepaper: [https://docs.icon.community/assets/btp-litepaper.pdf](/assets/btp-litepaper.pdf)
 * ICON BTP Standard: [https://github.com/icon-project/IIPs/blob/master/IIPS/iip-25.md](https://github.com/icon-project/IIPs/blob/master/IIPS/iip-25.md)
 * ICON BTP Fee Gathering Standard: [https://github.com/icon-project/IIPs/blob/master/IIPS/iip-35.md](https://github.com/icon-project/IIPs/blob/master/IIPS/iip-35.md)
 * ICON BTP Message Fragmentation Standard: [https://github.com/icon-project/IIPs/blob/master/IIPS/iip-40.md](https://github.com/icon-project/IIPs/blob/master/IIPS/iip-40.md)

@@ -9,9 +9,6 @@ const config: DocsThemeConfig = {
   project: {
     link: "https://github.com/icon-community/docs.icon.community"
   },
-  chat: {
-    link: "https://icon.community/icondiscord/"
-  },
   docsRepositoryBase: "https://github.com/icon-community/docs.icon.community/blob/master",
   useNextSeoProps(): NextSeoProps {
     const { asPath } = useRouter();
@@ -185,17 +182,13 @@ const config: DocsThemeConfig = {
           <h3 className="font-bold">Ecosystem</h3>
           <Link className='text-sm ' href="https://forum.icon.community/">Forum</Link>
           <Link className='text-sm'  href="https://tracker.icon.community/">ICON Tracker</Link>
-          <Link className='text-sm'  href="https://xcallscan.xyz/">Cross-chain Tracker</Link>
-          <Link className='text-sm'  href="https://icon.community/hanawallet/">Wallet</Link>
         </div>
         <div className="flex flex-col px-2">
           <h3 className="font-bold">Resources</h3>
-          <Link className='text-sm'  href="https://icon.community/branding-kit/">Branding Kit</Link>
-          <Link className='text-sm'  href="https://icon.community/glossary/">Glossary</Link>
+          <Link className='text-sm'  href="/assets/icon-all-logos.zip">Branding Kit</Link>
         </div>
         <div className="flex flex-col px-2">
           <h3 className="font-bold">Community</h3>
-          <Link className='text-sm'  href="https://icon.community/icondiscord/">Discord</Link>
           <Link  className='text-sm' href="https://twitter.com/poweredbyicx">X (Twitter)</Link>
           <Link  className='text-sm' href="https://coinmarketcap.com/community/profile/ICONNetwork">CoinMarketCap</Link>
           <p className="text-sm opacity-100">-</p>
@@ -204,14 +197,7 @@ const config: DocsThemeConfig = {
       </div>
     )
   },
-  faviconGlyph: "🌐",
-  navbar: {
-    extraContent: (
-      <a className="bg-black" href='https://icon.community/'>
-        <img src='/images/back-to-icon-button.png' alt='Back to ICON button' width='156' height='42'/>
-      </a>
-    )
-  }
+  faviconGlyph: "🌐"
 };
 
 export default config;

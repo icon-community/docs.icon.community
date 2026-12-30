@@ -5,6 +5,13 @@ slug: creating-a-crypto-wallet
 description: Creating an anonymous crypto wallet is easy, because self-custody blockchain wallets do not require KYC verification.
 author: eye-on-icon
 ---
+
+<div class="after-close">
+
+> **Archived page.** ICON is closed. This page is a historical record. Do not follow its steps or send funds based on it.
+
+</div>
+
 ## Introduction
 A crypto wallet or digital wallet, is an application that helps you store your crypto. It functions like a bank account and makes it possible for you to send and receive that crypto from anywhere in the world.
 
@@ -20,7 +27,7 @@ Deciding which one is better, **crypto exchange vs wallet**, all depends on the 
 
 ## Anonymous crypto wallet
 
-Creating an **anonymous crypto wallet** is easy, because self-custody blockchain wallets do not require KYC verification. With this [easy tutorial](https://icon.community/blog/2022/icon-wallet/), you will learn how to set up an anonymous crypto wallet, send transactions, use staking and more.
+Creating an **anonymous crypto wallet** is easy, because self-custody blockchain wallets do not require KYC verification. With this easy tutorial, you will learn how to set up an anonymous crypto wallet, send transactions, use staking and more.
 
 After installing a new (multi-blockchain) crypto wallet, users can make a **crypto wallet address** on whichever available blockchain they like. Not all crypto wallets allow access to multiple blockchains. However, [Hana Wallet](https://hanawallet.io/) supports up to 6 blockchains per user.
 

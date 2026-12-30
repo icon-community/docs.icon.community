@@ -5,6 +5,13 @@ slug: commission-rate
 description: A quick tutorial for validators on how to set up initCommisionRate and setCommissionRate using the tracker and how to unjail
 author: espanicon
 ---
+
+<div class="after-close">
+
+> **Archived page.** ICON is closed. This page is a historical record. Do not follow its steps or send funds based on it.
+
+</div>
+
 ## Introduction
 The update for the ICON Economic Policy 4.0 (IISS 4.0) has introduced two new features into the governance system for validators which are Commission Rates to distribute inflation to your stakers/voters and a new state in validators operations which is the possibility of being send to Jail if the node doesnt produce blocks.
 

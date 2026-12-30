@@ -2,7 +2,7 @@
 
 ### What is a block?
 
-From the ICON glossary, a [block](https://icon.community/glossary/block/) is defined as follows:
+From the ICON glossary, a block is defined as follows:
 
 > An addition to the ICON distributed ledger that may be validated. Consists of transactions
 
@@ -10,7 +10,7 @@ Blocks are an efficient way to maintain a synchronized state between multiple ma
 
 ### Block structure
 
-The ICON blockchain is based off of a [merkle tree](https://icon.community/glossary/merkle-tree/) ([wikipedia](https://en.wikipedia.org/wiki/Merkle\_tree)). It is also a forward-only-moving global state machine. Each block represents one step forward of the machine. This means updates to the decentralized database containing financial or non-financial information. To fulfill two of the major promises of the blockchain, the global state must be entirely trusted and reproducible at each step.
+The ICON blockchain is based off of a merkle tree ([wikipedia](https://en.wikipedia.org/wiki/Merkle\_tree)). It is also a forward-only-moving global state machine. Each block represents one step forward of the machine. This means updates to the decentralized database containing financial or non-financial information. To fulfill two of the major promises of the blockchain, the global state must be entirely trusted and reproducible at each step.
 
 As such, each block contains information in two categories: metadata about the blockchain itself and information about the updates in this step forward of the global state of the blockchain. The metadata is the version of the blockchain being run. The state-update-data is as follows: current time, block ID, block producer / validator information, transactions in this step, and log information.
 

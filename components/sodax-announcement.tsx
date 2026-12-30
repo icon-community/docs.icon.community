@@ -19,6 +19,8 @@ export function SodaxAnnouncement() {
   const [bannerVisible, setBannerVisible] = useState(false);
 
   useEffect(() => {
+    // Not shown once the docs are closed (see close-switch.tsx).
+    if (!document.documentElement.hasAttribute("data-before-close")) return;
     try {
       if (!localStorage.getItem(MODAL_DISMISSED_KEY)) {
         setModalOpen(true);

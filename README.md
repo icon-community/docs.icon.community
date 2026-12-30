@@ -123,6 +123,6 @@ This website is built with the Nextra Docs Theme. For further information on the
 
 ---
 
-If you have any questions, please reach out to us on [Discord](https://icon.community/icondiscord/).
+If you have any questions, please reach out to us on Discord.
 
 

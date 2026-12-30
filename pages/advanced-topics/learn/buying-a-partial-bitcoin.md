@@ -5,6 +5,13 @@ slug: buying-a-partial-bitcoin
 description: Bitcoin (BTC) has been around for a while, but it is still one of the most popular and talked about cryptocurrencies.
 author: eye-on-icon
 ---
+
+<div class="after-close">
+
+> **Archived page.** ICON is closed. This page is a historical record. Do not follow its steps or send funds based on it.
+
+</div>
+
 ## Introduction
 Bitcoin (BTC) has been around for a while, but it is still one of the most popular and talked about cryptocurrencies. Many have asked: **Should I buy bitcoin?** Or even wondered Is it too **late to buy bitcoin**?
 
@@ -22,7 +29,7 @@ The **best time to buy bitcoin** in the ICON ecosystem is now, as BTCB has becom
 [Balanced Network](https://balanced.network/) and the [Nexus Portal](https://nexusportal.io/transfer) allow users to interact with Bitcoin on the ICON blockchain. Users can bridge and/or buy a partial Bitcoin within a few clicks. It is easy to find out **how much bitcoin is $100** on the [Balanced Network](https://balanced.network/) decentralized exchange. At the time of writing, a user will receive 0.006 BTC in exchange for $100. **How much is 10 bitcoin worth?** At the time of writing, this will set you back roughly $170,000.
 
 ## Creating a crypto wallet
-A crypto wallet is a digital wallet that stores the public and private keys which are used to identify the owner of the cryptocurrency. If you’re wondering **how to create a crypto wallet**, you can read [this post](https://icon.community/learn/creating-a-crypto-wallet/) about creating an anonymous crypto wallet.
+A crypto wallet is a digital wallet that stores the public and private keys which are used to identify the owner of the cryptocurrency. If you’re wondering **how to create a crypto wallet**, you can read [this post](/advanced-topics/learn/creating-a-wallet) about creating an anonymous crypto wallet.
 
 Once you have set yourself up with a **crypto wallet address**, you can log into a decentralized exchange. Decentralized exchanges and other **decentralized finance projects** offer access to **anonymous crypto wallets** and enable the buying and selling of crypto coins like bitcoin.
 
