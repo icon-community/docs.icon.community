@@ -1,13 +1,14 @@
 {
   "name": "nextra-docs-template",
   "version": "0.0.1",
+  "packageManager": "pnpm@10.34.10",
   "engines": {
-    "node": "22.x"
+    "node": "24.x"
   },
   "description": "Nextra docs template",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/generate-rss.mjs && node scripts/generate-sitemap.js && next build",
     "start": "next start"
   },
   "repository": {
@@ -21,8 +22,6 @@
   },
   "homepage": "https://github.com/shuding/nextra-docs-template#readme",
   "dependencies": {
-    "@mendable/search": "^0.0.183",
-    "@tailwindcss/typography": "^0.5.9",
     "@vercel/analytics": "^1.0.1",
     "clsx": "^2.1.1",
     "cookies-next": "^2.1.2",
@@ -36,8 +35,7 @@
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "sharp": "^0.35.0",
-    "tailwind-merge": "^2.4.0",
-    "tailwindcss-filters": "^3.0.0"
+    "tailwind-merge": "^2.4.0"
   },
   "devDependencies": {
     "@types/next-seo": "^2.1.2",

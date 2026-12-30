@@ -5,19 +5,6 @@ const withNextra = require("nextra")({
 });
 
 module.exports = withNextra({
-  async redirects() {
-    return [
-      {
-        source: "/cross-chain-communication/integrations",
-        destination: "/cross-chain-communication/active-development",
-        permanent: true // or false if the redirect is temporary
-      }
-    ];
-  },
-  webpack: (config, { isServer, dev }) => {
-    if (isServer && !dev) {
-      require("./scripts/generate-sitemap");
-    }
-    return config;
-  }
+  output: "export",
+  images: { unoptimized: true }
 });
