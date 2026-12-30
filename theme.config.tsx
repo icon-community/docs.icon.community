@@ -6,7 +6,7 @@ import Link from "next/link";
 import { NextSeoProps } from "next-seo";
 
 const ARCHIVE_DESCRIPTION =
-  "The ICON Network has closed. This documentation is kept as a historical record and is no longer maintained.";
+  "Archive of the ICON Network documentation. The network's final day is 31 December 2026. Kept as a historical record and no longer maintained.";
 const ARCHIVE_IMAGE = "https://docs.icon.community/images/link-preview-archive.png";
 
 function useDescription() {
