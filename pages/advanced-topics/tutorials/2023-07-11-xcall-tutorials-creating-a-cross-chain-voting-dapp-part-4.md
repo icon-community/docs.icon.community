@@ -209,7 +209,7 @@ In this tutorial we finish up the ICON GMP (xCall) series setting up the unit te
 We invite you to use ICON GMP (xCall) and give your projects cross chain capabilities, if you need help or want to join our developer community you can visit the Discord Channels for the ICON Project.
 
 ## Further Resources
-* Smart contracts in the official docs: https://docs.icon.community/icon-stack/smart-contracts
+* Smart contracts in the official docs: [https://docs.icon.community/develop-on-icon-chain/smart-contracts](/develop-on-icon-chain/smart-contracts)
 * Java score examples: https://github.com/icon-project/java-score-examples
 * Javaee scorex: https://github.com/icon-project/javaee-scorex
 * javaee api docs: https://www.javadoc.io/doc/foundation.icon/javaee-api/latest/index.html

@@ -116,5 +116,5 @@ This game contract is deployed on the ICON blockchain, and the following are the
 
 ---
 
-- **Jump back to [Part-1](/tutorials/zkp-on-icon-pt1/)**
-- **Jump back to [Part-2](/tutorials/zkp-on-icon-pt2/)**
+- **Jump back to [Part-1](/advanced-topics/tutorials/2023-05-10-zero-knowledge-proofs-on-icon-pt1)**
+- **Jump back to [Part-2](/advanced-topics/tutorials/2023-05-11-zero-knowledge-proofs-on-icon-pt2)**

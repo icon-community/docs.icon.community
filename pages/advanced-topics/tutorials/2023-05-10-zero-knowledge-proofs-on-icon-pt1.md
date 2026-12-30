@@ -121,5 +121,5 @@ Once we have the arithmetic circuits in place, we can generate and verify proofs
 If all of this seems overwhelming, don’t worry. In Part 2, we will explore these tools in more detail and learn how to use them.
 
 ---
-* **Jump ahead to [Part-2](/tutorials/zkp-on-icon-pt2/)**
-* **Jump ahead to [Part-3](/tutorials/zkp-on-icon-pt3/)**
+* **Jump ahead to [Part-2](/advanced-topics/tutorials/2023-05-11-zero-knowledge-proofs-on-icon-pt2)**
+* **Jump ahead to [Part-3](/advanced-topics/tutorials/2023-05-12-zero-knowledge-proofs-on-icon-pt3)**

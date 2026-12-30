@@ -11,6 +11,9 @@ tags:
 - solidity
 - ICON GMP (xCall)
 ---
+
+> **Testnets offline.** This guide uses ICON test networks that have been shut down, so its steps can no longer be completed.
+
 ## Introduction
 
 In the first part of this series about creating a cross chain voting dApp that interacts with ICON GMP (xCall) we went over the process of setting up the project and detailing the code logic in our Java and Solidity smart contracts.
@@ -200,7 +203,7 @@ By doing this we learned what ICON GMP (xCall) is and how it allows us as develo
 We invite you to use ICON GMP (xCall) and give your projects cross chain capabilities and we are excited to see the great projects that ICON GMP (xCall) can make possible so that we can continue connecting chains in the blockchain space!.
 
 ## Further Resources
-* Smart contracts in the official docs: https://docs.icon.community/icon-stack/smart-contracts
+* Smart contracts in the official docs: [https://docs.icon.community/develop-on-icon-chain/smart-contracts](/develop-on-icon-chain/smart-contracts)
 * Java score examples: https://github.com/icon-project/java-score-examples
 * Javaee scorex: https://github.com/icon-project/javaee-scorex
 * javaee api docs: https://www.javadoc.io/doc/foundation.icon/javaee-api/latest/index.html

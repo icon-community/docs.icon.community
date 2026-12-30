@@ -15,7 +15,7 @@ With ICON Bridge, we are fast-tracking ICON interoperability to meet community a
 
 ## Why ICON Bridge?
 
-Due to [high gas consumption fee issues](/blog/2022/introducing-icon-bridge-f8d3f2d93bf8/) encountered during BTP development, ICON decided to implement a phased approach to interoperability by introducing ICON Bridge–an early iteration of BTP that maintains most of BTP’s key technical features–as an interim bridging solution as BTP development continues in the background.
+Due to high gas consumption fee issues encountered during BTP development, ICON decided to implement a phased approach to interoperability by introducing ICON Bridge–an early iteration of BTP that maintains most of BTP’s key technical features–as an interim bridging solution as BTP development continues in the background.
 
 ## ICON Bridge vs. BTP
 

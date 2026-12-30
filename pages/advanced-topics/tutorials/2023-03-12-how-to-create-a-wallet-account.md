@@ -14,11 +14,11 @@ tags:
 
 To follow this tutorial is necessary to setup the project folder accordingly to the method that you are going to be using for creating the account. Follow these instructions for setting up the project folder:
 
-* [Setting up the project folder](https://docs.icon.community/icon-stack/accounts-and-authentication#setting-up-the-project-folder.)
+* [Setting up the project folder](/develop-on-icon-chain/accounts-and-authentication#setting-up-the-project-folder)
 
 ## Using goloop CLI
 
-[Goloop CLI](https://docs.icon.community/concepts/blockchain-components/goloop) is a terminal utility that you can use to generate accounts and make RPC JSON requests easily from the command line.
+[Goloop CLI](/develop-on-icon-chain/blockchain-components/goloop) is a terminal utility that you can use to generate accounts and make RPC JSON requests easily from the command line.
 
 For a list of all the commands that you can use please visit the [following link](https://github.com/icon-project/goloop/blob/master/doc/goloop_cli.md#goloop).
 
@@ -216,4 +216,4 @@ runAsync()
 ```
 
 ## Further Resources
-* https://docs.icon.community/getting-started/how-to-create-a-wallet-account
+* [https://docs.icon.community/operate-icon/how-to-create-a-wallet-account](/operate-icon/how-to-create-a-wallet-account)
